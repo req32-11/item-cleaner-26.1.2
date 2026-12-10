@@ -1,0 +1,27 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "itemcleaner"
+version = "26.1.2-1.0.0"
+displayName = "掉落物清理"
+authors = "req32"
+description = '''
+以玩家为中心扫描一定范围内的掉落物，检测到就弹出 10 秒倒计时提示，到点自动清理。
+范围、倒计时、功能开关都能在设置界面里改，设置界面默认按键 J。
+'''
+
+[[dependencies.itemcleaner]]
+modId = "neoforge"
+type = "required"
+versionRange = "[26.1.2,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.itemcleaner]]
+modId = "minecraft"
+type = "required"
+versionRange = "[26.1.2,26.2.0)"
+ordering = "NONE"
+side = "BOTH"

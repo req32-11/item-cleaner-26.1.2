@@ -1,0 +1,13 @@
+{
+  "itemcleaner.hud.countdown": "Item cleanup: %s s left (%s items)",
+  "itemcleaner.msg.cleared": "Cleared %s dropped items",
+  "itemcleaner.config.title": "Item Cleanup · Settings",
+  "itemcleaner.config.enabled": "Cleanup: %s",
+  "itemcleaner.config.on": "ON",
+  "itemcleaner.config.off": "OFF",
+  "itemcleaner.config.range": "Range: %s × %s blocks",
+  "itemcleaner.config.countdown": "Countdown: %s s",
+  "itemcleaner.config.hint": "Range is a square centered on the player",
+  "key.categories.itemcleaner": "Item Cleanup",
+  "key.itemcleaner.open_config": "Open Settings"
+}
