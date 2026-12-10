@@ -8,6 +8,6 @@
   "itemcleaner.config.range": "范围：%s × %s 格",
   "itemcleaner.config.countdown": "倒计时：%s 秒",
   "itemcleaner.config.hint": "范围以玩家为中心，边长按格计算",
-  "key.categories.itemcleaner": "掉落物清理",
-  "key.itemcleaner.open_config": "打开设置界面"
+  "key.category.itemcleaner.main": "掉落物清理",
+  "key.itemcleaner.open_config": "掉落物清理：打开设置界面"
 }

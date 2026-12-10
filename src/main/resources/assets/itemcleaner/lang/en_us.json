@@ -8,6 +8,6 @@
   "itemcleaner.config.range": "Range: %s × %s blocks",
   "itemcleaner.config.countdown": "Countdown: %s s",
   "itemcleaner.config.hint": "Range is a square centered on the player",
-  "key.categories.itemcleaner": "Item Cleanup",
-  "key.itemcleaner.open_config": "Open Settings"
+  "key.category.itemcleaner.main": "Item Cleanup",
+  "key.itemcleaner.open_config": "Item Cleanup: Open Settings"
 }

@@ -25,11 +25,18 @@ public final class ItemCleanerClient {
     /** 客户端镜像用的追踪器：只用来算“还剩几秒”，不负责删除。 */
     public static final ItemCleanupTracker TRACKER = new ItemCleanupTracker();
 
+    /**
+     * 独立的按键分类，控制设置里会单独显示成一组「掉落物清理」，
+     * 不用去「杂项」里翻。分类名走 key.category.itemcleaner.main。
+     */
+    public static final KeyMapping.Category CATEGORY = new KeyMapping.Category(
+            Identifier.fromNamespaceAndPath(ItemCleanerMod.MODID, "main"));
+
     public static final KeyMapping OPEN_CONFIG = new KeyMapping(
             "key.itemcleaner.open_config",
             InputConstants.Type.KEYSYM,
             InputConstants.KEY_J,
-            KeyMapping.Category.MISC);
+            CATEGORY);
 
     private ItemCleanerClient() {
     }
@@ -41,6 +48,7 @@ public final class ItemCleanerClient {
     }
 
     private static void onRegisterKeyMappings(RegisterKeyMappingsEvent event) {
+        event.registerCategory(CATEGORY);
         event.register(OPEN_CONFIG);
     }
 
