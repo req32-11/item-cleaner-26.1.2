@@ -4,7 +4,7 @@ license = "MIT"
 
 [[mods]]
 modId = "itemcleaner"
-version = "26.1.2-1.0.1"
+version = "26.1.2-1.0.2"
 displayName = "掉落物清理"
 authors = "req32"
 description = '''

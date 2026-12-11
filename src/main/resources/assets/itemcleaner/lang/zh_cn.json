@@ -1,7 +1,7 @@
 {
   "itemcleaner.hud.countdown": "掉落物清理：%s 秒后清理（%s 个）",
   "itemcleaner.msg.cleared": "已清理 %s 个掉落物",
-  "itemcleaner.config.title": "掉落物清理 · 设置",
+  "itemcleaner.config.title": "清理掉落物",
   "itemcleaner.config.enabled": "清理功能：%s",
   "itemcleaner.config.on": "开启",
   "itemcleaner.config.off": "关闭",
@@ -9,5 +9,5 @@
   "itemcleaner.config.countdown": "倒计时：%s 秒",
   "itemcleaner.config.hint": "范围以玩家为中心，边长按格计算",
   "key.category.itemcleaner.main": "掉落物清理",
-  "key.itemcleaner.open_config": "掉落物清理：打开设置界面"
+  "key.itemcleaner.open_config": "掉落物清理"
 }
